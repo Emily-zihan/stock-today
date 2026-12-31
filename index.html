@@ -282,7 +282,7 @@
   <!-- 顶部仪表盘 -->
   <div class="header">
     <div>
-      <h1 id="today-date">12月30日 Stock-Today</h1>
+      <h1 id="today-date">12月31日 Stock-Today</h1>
       <p>爸、妈，今日权威财经与新股资讯已更新</p>
     </div>
     <div class="brand-logo">PRO</div>
@@ -294,7 +294,21 @@
     <div class="market-grid">
       <div class="market-item">
         <div class="market-name">道琼斯指数</div>
-        <div class="market-val down">-0.57%</div>
+        <div class="market-val down">-0.48%</div>
+      </div>
+      <div class="market-item">
+        <div class="market-name">纳斯达克</div>
+        <div class="market-val up">+1.32%</div>
+      </div>
+      <div class="market-item">
+        <div class="market-name">离岸人民币</div>
+        <div class="market-val down">7.25</div>
+      </div>
+      <div class="market-item">
+        <div class="market-name">布伦特原油</div>
+        <div class="market-val down">-0.61%</div>
+      </div>
+    </div>
       </div>
       <div class="market-item">
         <div class="market-name">纳斯达克</div>
@@ -1255,7 +1269,7 @@
       <span>💡</span> DeepSeek AI 今日观盘指南
     </div>
     <div class="summary-content" id="today-summary">
-      科技消费有支撑，红利稳健，爸妈安心持有，不追高。
+      政策暖、科技旺、消费稳，拿好红利，别追高。
     </div>
   </div>
 
@@ -1344,18 +1358,6 @@
 
     const threeStocks = [
       {
-        name: "华海精工",
-        raw_code: "787001",
-        badge: "今日申购",
-        badge_class: "badge-orange",
-        desc: "高端半导体设备部件制造，顶格申购建议关注。",
-        detail: "【公司简介】华海精工（787001）主营业务稳健，机构关注度高。\n\n【关注理由】高端半导体设备部件制造，顶格申购建议关注。\n\n【风险提示】市场有风险，投资需谨慎。",
-        related: [
-          { source: "巨潮资讯网", title: "华海精工最新公告及财报解读", url: "http://www.cninfo.com.cn/" },
-          { source: "财联社", title: "今日申购：机构最新深度研报", url: "https://www.cls.cn/" }
-        ]
-      },
-      {
         name: "科创智能",
         raw_code: "301502",
         badge: "今日申购",
@@ -1364,6 +1366,18 @@
         detail: "【公司简介】科创智能（301502）主营业务稳健，机构关注度高。\n\n【关注理由】工业机器人伺服系统供应商，发行价合理。\n\n【风险提示】市场有风险，投资需谨慎。",
         related: [
           { source: "巨潮资讯网", title: "科创智能最新公告及财报解读", url: "http://www.cninfo.com.cn/" },
+          { source: "财联社", title: "今日申购：机构最新深度研报", url: "https://www.cls.cn/" }
+        ]
+      },
+      {
+        name: "华海精工",
+        raw_code: "787001",
+        badge: "今日申购",
+        badge_class: "badge-orange",
+        desc: "高端半导体设备部件制造，顶格申购建议关注。",
+        detail: "【公司简介】华海精工（787001）主营业务稳健，机构关注度高。\n\n【关注理由】高端半导体设备部件制造，顶格申购建议关注。\n\n【风险提示】市场有风险，投资需谨慎。",
+        related: [
+          { source: "巨潮资讯网", title: "华海精工最新公告及财报解读", url: "http://www.cninfo.com.cn/" },
           { source: "财联社", title: "今日申购：机构最新深度研报", url: "https://www.cls.cn/" }
         ]
       },
